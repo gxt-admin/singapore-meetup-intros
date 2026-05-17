@@ -1,0 +1,273 @@
+{
+  "event": {
+    "title": "GrowthX Meetup — Singapore",
+    "date": "2026-05-17",
+    "host": "Udayan"
+  },
+  "attendees": [
+    {
+      "slug": "abhijit-singh",
+      "name": "Abhijit Singh",
+      "headline": "NTU MBA '26 · Strategy/Ventures · ZUZU Hospitality",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/abhijitsingh94",
+      "meet": [
+        { "name": "Pranjal Kalra", "slug": "pranjal-kalra", "why": "Country Director at Agoda — closest match to your hospitality + strategy lens, and an exact 10-year-out look at the operator path you're considering." },
+        { "name": "Rahul Thayyalamkandy", "slug": "rahul-thayyalamkandy", "why": "Vertex Ventures (top SE Asia VC) — the easiest bridge into the SG VC scene from an NTU MBA seat." }
+      ]
+    },
+    {
+      "slug": "saloni-chandra",
+      "name": "Saloni Chandra",
+      "headline": "AI PM @ FYXLIFE · 2X Chief of Staff",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/saloni-chandra",
+      "meet": [
+        { "name": "Emily Chin", "slug": "emily-chin", "why": "Runs GenAI product marketing at TikTok — your direct peer at platform scale. Compare AI PM playbooks." },
+        { "name": "Ayan Sircar", "slug": "ayan-sircar", "why": "Building AI-native products with real ARR across 7+ markets — closest to where FYXLIFE wants to go on distribution." }
+      ]
+    },
+    {
+      "slug": "ayan-sircar",
+      "name": "Ayan Sircar",
+      "headline": "AI-native products · $x.yM ARR in 7+ markets · ex-Lazada · Afresh",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/sircarayan",
+      "meet": [
+        { "name": "Saloni Chandra", "slug": "saloni-chandra", "why": "Peer AI PM — she's a 2X CoS who's now scaling AI product systems. Same problem space, different angle." },
+        { "name": "Mayank Sancheti", "slug": "mayank-sancheti", "why": "SVP at Pocket FM (ex-Grab/OYO) — content + AI at distribution scale. He's seen what kills consumer AI at scale." }
+      ]
+    },
+    {
+      "slug": "lionel-sim",
+      "name": "Lionel Sim",
+      "headline": "Founder @ The AI Capitol · Creator of OpenClaw SG · TikTok/Tencent/Apple alum",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/lionelshen",
+      "meet": [
+        { "name": "Ankit Singi", "slug": "ankit-singi", "why": "Sells enterprise AI at Dataiku — exactly the customer pipeline OpenClaw needs to plug into. Distribution partner." },
+        { "name": "Rahul Thayyalamkandy", "slug": "rahul-thayyalamkandy", "why": "Community & comms at Vertex Ventures SE Asia — your most useful relationship for ecosystem leverage in SG." }
+      ]
+    },
+    {
+      "slug": "dakshita-gandhi",
+      "name": "Dakshita Gandhi",
+      "headline": "Growth & Digital Commerce · Shopee/Bain · INSEAD MBA · Nudge",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/dakshitagandhi",
+      "meet": [
+        { "name": "Pranjal Kalra", "slug": "pranjal-kalra", "why": "Ex-Bain → INSEAD → Country Director at Agoda. He's the operator playbook you're four steps away from running." },
+        { "name": "Lakshya Arora", "slug": "lakshya-arora", "why": "Meta APAC GTM — the distribution arm that complements your commerce side. Joint plays for Nudge become obvious." }
+      ]
+    },
+    {
+      "slug": "abhinay-peddisetty",
+      "name": "Abhinay Peddisetty",
+      "headline": "Co-Founder & CEO @ BukuWarung (YC S20) · Jakarta",
+      "city": "Jakarta",
+      "linkedin": "https://www.linkedin.com/in/abh1nay",
+      "meet": [
+        { "name": "Alka Gupta", "slug": "alka-gupta", "why": "Your former BukuWarung colleague — now CEO of Podium. Easiest reconnection in the room and likely sharpest mutual notes." },
+        { "name": "Rahul Thayyalamkandy", "slug": "rahul-thayyalamkandy", "why": "Vertex Ventures SEA — the right fund for BukuWarung's next chapter and SMB fintech narratives in Indonesia." }
+      ]
+    },
+    {
+      "slug": "alka-gupta",
+      "name": "Alka Gupta",
+      "headline": "CEO & Co-Founder @ Podium · ex-BukuWarung & Grab",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/alka-gupta-ag",
+      "meet": [
+        { "name": "Abhinay Peddisetty", "slug": "abhinay-peddisetty", "why": "Your BukuWarung co-founder is in the room — the warmest reconnect and a useful mirror on the SE Asia SMB landscape now." },
+        { "name": "Vishal Gupta", "slug": "vishal-gupta", "why": "Ecosystem + community-led growth specialist (Paytm, Jovian YC S21). Direct peer on the Podium engine." }
+      ]
+    },
+    {
+      "slug": "emily-chin",
+      "name": "Emily Chin",
+      "headline": "Global Product Marketing, GenAI @ TikTok · IAB AI Council · ex-YouTube/Grab/Ogilvy",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/emilychinhl",
+      "meet": [
+        { "name": "Saloni Chandra", "slug": "saloni-chandra", "why": "AI PM peer at startup scale — she sees the same problems you do at TikTok but from the 0-1 side." },
+        { "name": "Alin Dobrea", "slug": "alin-dobrea", "why": "Marketing & Growth Director at Airwallex — fellow B2B/B2C marketer running fintech at SG scale. WEF Shaper for added trust signal." }
+      ]
+    },
+    {
+      "slug": "lakshya-arora",
+      "name": "Lakshya Arora",
+      "headline": "GTM @ Meta APAC",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/lakshyaarora",
+      "meet": [
+        { "name": "Nik Vora", "slug": "nik-vora", "why": "Three-time 0→25M ARR enterprise sales leader across APJ — the most useful operator-to-platform conversation in the room for you." },
+        { "name": "Amrutha", "slug": "amrutha", "why": "APAC product demand gen lead at Red Hat — direct GTM peer on the enterprise side." }
+      ]
+    },
+    {
+      "slug": "alin-dobrea",
+      "name": "Alin Dobrea",
+      "headline": "Marketing & Growth Director (B2B & B2C) @ Airwallex · WEF Global Shaper",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/alindobrea",
+      "meet": [
+        { "name": "Emily Chin", "slug": "emily-chin", "why": "Global GenAI marketer at TikTok — peer on B2C marketing at scale, and likely the most generous AI-in-marketing brain in the room." },
+        { "name": "Nishita Goyal", "slug": "nishita-goyal", "why": "B2B sales & partnerships in SaaS/Fintech — the sales counterpart to your marketing engine." }
+      ]
+    },
+    {
+      "slug": "vishal-gupta",
+      "name": "Vishal Gupta",
+      "headline": "Ecosystem Builder · Paytm · Jovian (YC S21)",
+      "city": "India",
+      "linkedin": "https://www.linkedin.com/in/vishalpathikgupta",
+      "meet": [
+        { "name": "Alka Gupta", "slug": "alka-gupta", "why": "Community-led growth peer at Podium — exactly the playbook overlap you'll both want to compare." },
+        { "name": "Rahul Thayyalamkandy", "slug": "rahul-thayyalamkandy", "why": "Vertex Ventures SEA — community + ecosystem at the fund level. Useful for opening doors to SE Asia portfolio." }
+      ]
+    },
+    {
+      "slug": "ayushi-kotak",
+      "name": "Ayushi Kotak",
+      "headline": "GTM & Growth @ Rently · Cornell",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/ayushi-kotak-baa036138",
+      "meet": [
+        { "name": "Lakshya Arora", "slug": "lakshya-arora", "why": "Meta APAC GTM — the most senior GTM operator you can have a clean mentor-style conversation with in 20 minutes." },
+        { "name": "Dakshita Gandhi", "slug": "dakshita-gandhi", "why": "Shopee/Bain/INSEAD on growth + digital commerce — closest archetype of where you can be in 5 years." }
+      ]
+    },
+    {
+      "slug": "amrutha",
+      "name": "Amrutha",
+      "headline": "APAC Product Demand Gen @ Red Hat · AI & GTM",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/amruthaap",
+      "meet": [
+        { "name": "Nishita Goyal", "slug": "nishita-goyal", "why": "B2B SaaS sales counterpart — your pipeline lives downstream of her partnerships motion." },
+        { "name": "Lakshya Arora", "slug": "lakshya-arora", "why": "Meta APAC GTM — sharpens your channel thinking for AI demand gen in the region." }
+      ]
+    },
+    {
+      "slug": "rahul-thayyalamkandy",
+      "name": "Rahul Thayyalamkandy",
+      "headline": "Comms & Community @ Vertex Ventures SE Asia & India",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/rahulthayyalamkandy",
+      "meet": [
+        { "name": "Abhinay Peddisetty", "slug": "abhinay-peddisetty", "why": "BukuWarung CEO (YC S20, Jakarta) — high-signal SE Asia founder for your portfolio map." },
+        { "name": "Lionel Sim", "slug": "lionel-sim", "why": "Building the AI Capitol + OpenClaw SG — the right ecosystem partner for any Vertex AI thesis work." }
+      ]
+    },
+    {
+      "slug": "ankit-singi",
+      "name": "Ankit Singi",
+      "headline": "Transforming Enterprises with AI at Scale @ Dataiku",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/ankit-singi-57453969",
+      "meet": [
+        { "name": "Lionel Sim", "slug": "lionel-sim", "why": "AI Capitol founder + OpenClaw — your most natural ecosystem partner and customer pipeline in SG." },
+        { "name": "Nik Vora", "slug": "nik-vora", "why": "0→1 enterprise sales leader in data & AI infra. Same buyer, different motion — compare notes." }
+      ]
+    },
+    {
+      "slug": "pranjal-kalra",
+      "name": "Pranjal Kalra",
+      "headline": "Country Director @ Agoda · ex-Bain · INSEAD",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/pranjalkalra",
+      "meet": [
+        { "name": "Dakshita Gandhi", "slug": "dakshita-gandhi", "why": "Shopee/Bain/INSEAD on growth + commerce — same operating system, complementary stage." },
+        { "name": "Mayank Sancheti", "slug": "mayank-sancheti", "why": "Pocket FM SVP, ex-Grab/OYO — fellow large-scale operator running consumer in Asia." }
+      ]
+    },
+    {
+      "slug": "krish-iyer",
+      "name": "Krish Iyer",
+      "headline": "GrowthX member · Singapore",
+      "city": "Singapore",
+      "linkedin": "",
+      "meet": [
+        { "name": "Udayan", "slug": "udayan", "why": "Find the host — Udayan will plug you into the right circle based on what you're working on right now." },
+        { "name": "Saloni Chandra", "slug": "saloni-chandra", "why": "AI PM at FYXLIFE — a generous, sharp connector to the AI product crowd in this room." }
+      ]
+    },
+    {
+      "slug": "rishit-bansal",
+      "name": "Rishit Bansal",
+      "headline": "Cloudflare · MIT Media Lab · Founding team @ Dyte · Full-stack/DevOps/CyberSec",
+      "city": "Bengaluru",
+      "linkedin": "https://www.linkedin.com/in/bansal-rishit",
+      "meet": [
+        { "name": "Abhishek Kankani", "slug": "abhishek-kankani", "why": "Your former Dyte CEO, now Head of ETI India at Cloudflare — the warmest and highest-leverage reconnect in the room." },
+        { "name": "Savinay Patlolla", "slug": "savinay-patlolla", "why": "CTO at Hivel — fellow technical leader, IIT KGP, builder mindset." }
+      ]
+    },
+    {
+      "slug": "zang",
+      "name": "Zang",
+      "headline": "Tech · Game · Designer · Art @ WECHEER · Ho Chi Minh City",
+      "city": "Ho Chi Minh City",
+      "linkedin": "https://www.linkedin.com/in/giangdang0115",
+      "meet": [
+        { "name": "Lionel Sim", "slug": "lionel-sim", "why": "AI Capitol + OpenClaw — design/creator overlap with real AI tooling potential. The most useful brain for your stack." },
+        { "name": "Mayank Sancheti", "slug": "mayank-sancheti", "why": "Pocket FM SVP — content + entertainment tech at scale, useful adjacency for game/design." }
+      ]
+    },
+    {
+      "slug": "abhishek-kankani",
+      "name": "Abhishek Kankani",
+      "headline": "Head of ETI India @ Cloudflare · Co-Founder/ex-CEO Dyte.io (acq. Cloudflare) · Forbes 30U30",
+      "city": "India",
+      "linkedin": "https://www.linkedin.com/in/abhishekkankani",
+      "meet": [
+        { "name": "Rishit Bansal", "slug": "rishit-bansal", "why": "Your former Dyte founding-team engineer, now also at Cloudflare. Warmest reconnect, easy joint plays." },
+        { "name": "Alka Gupta", "slug": "alka-gupta", "why": "CEO of Podium — fellow founder, complementary lens on community-led growth post-startup." }
+      ]
+    },
+    {
+      "slug": "nishita-goyal",
+      "name": "Nishita Goyal",
+      "headline": "B2B Sales & Partnerships · SaaS & Fintech · CarTrade",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/nishita-goyal",
+      "meet": [
+        { "name": "Amrutha", "slug": "amrutha", "why": "APAC demand gen lead at Red Hat — your marketing counterpart for enterprise SaaS partnerships." },
+        { "name": "Alin Dobrea", "slug": "alin-dobrea", "why": "B2B/B2C marketing director at Airwallex — direct fintech overlap." }
+      ]
+    },
+    {
+      "slug": "savinay-patlolla",
+      "name": "Savinay Patlolla",
+      "headline": "CTO @ Hivel · IIT Kharagpur · Marathoner",
+      "city": "Hyderabad",
+      "linkedin": "https://www.linkedin.com/in/savinayp",
+      "meet": [
+        { "name": "Rishit Bansal", "slug": "rishit-bansal", "why": "Cloudflare engineer + Dyte founding team — fellow deep technical leader, easy peer conversation." },
+        { "name": "Mayank Sancheti", "slug": "mayank-sancheti", "why": "Fellow IIT KGP alum, now SVP at Pocket FM. Operator + technical leader axis." }
+      ]
+    },
+    {
+      "slug": "nik-vora",
+      "name": "Nik Vora",
+      "headline": "0→1 Enterprise Sales · 3× $0–25M ARR across APJ · Data & AI infra",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/nik--vora",
+      "meet": [
+        { "name": "Ankit Singi", "slug": "ankit-singi", "why": "Enterprise AI at Dataiku — exact buyer overlap. Fastest pipeline conversation in the room." },
+        { "name": "Lakshya Arora", "slug": "lakshya-arora", "why": "Meta APAC GTM — distribution-level peer, the right person to debate channel strategy with." }
+      ]
+    },
+    {
+      "slug": "mayank-sancheti",
+      "name": "Mayank Sancheti",
+      "headline": "SVP @ Pocket FM · ex-Grab/OYO · IIT Kharagpur",
+      "city": "Singapore",
+      "linkedin": "https://www.linkedin.com/in/sanchetimayank",
+      "meet": [
+        { "name": "Pranjal Kalra", "slug": "pranjal-kalra", "why": "Country Director at Agoda — fellow large-scale consumer operator in SE Asia. The closest archetypal peer." },
+        { "name": "Ayan Sircar", "slug": "ayan-sircar", "why": "AI-native products at real ARR — content + AI distribution is your next surface, his current one." }
+      ]
+    }
+  ]
+}

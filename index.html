@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0a0a0a" />
+<title>Who should you meet · GrowthX Singapore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  :root {
+    --bg: #0a0a0a;
+    --bg-soft: #111111;
+    --ink: #ededed;
+    --ink-muted: #9a9a9a;
+    --ink-dim: #6b6b6b;
+    --line: rgba(255,255,255,0.08);
+    --accent: #f7d046; /* warm GrowthX gold */
+    --serif: "Instrument Serif", ui-serif, Georgia, serif;
+    --mono: "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    --sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    min-height: 100dvh;
+  }
+  body {
+    background-image:
+      radial-gradient(1200px 600px at 50% -200px, rgba(247,208,70,0.10), transparent 60%),
+      radial-gradient(800px 400px at 100% 100%, rgba(80,140,255,0.06), transparent 60%);
+    background-attachment: fixed;
+  }
+  .wrap {
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 28px 20px 80px;
+    padding-top: max(28px, env(safe-area-inset-top));
+    padding-bottom: max(80px, env(safe-area-inset-bottom));
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--ink-dim);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(34px, 8vw, 44px);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin: 0 0 8px;
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+  .lede {
+    color: var(--ink-muted);
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 28px;
+    max-width: 36ch;
+  }
+
+  .search {
+    position: relative;
+    margin-top: 8px;
+  }
+  .search-label {
+    display: block;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--ink-dim);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .search input {
+    width: 100%;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px; /* avoid iOS zoom */
+    outline: none;
+    transition: border-color 0.18s ease, background 0.18s ease;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .search input::placeholder { color: var(--ink-dim); }
+  .search input:focus {
+    border-color: rgba(247,208,70,0.5);
+    background: rgba(255,255,255,0.06);
+  }
+
+  .suggestions {
+    position: absolute;
+    z-index: 5;
+    top: calc(100% + 6px);
+    left: 0; right: 0;
+    background: rgba(18,18,18,0.96);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    max-height: 280px;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    display: none;
+  }
+  .suggestions.open { display: block; }
+  .suggest-item {
+    padding: 13px 16px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .suggest-item:last-child { border-bottom: none; }
+  .suggest-item:hover,
+  .suggest-item.active {
+    background: rgba(255,255,255,0.05);
+  }
+  .suggest-name { font-size: 15px; color: var(--ink); }
+  .suggest-headline {
+    font-size: 12px;
+    color: var(--ink-dim);
+    line-height: 1.35;
+  }
+
+  .result { margin-top: 32px; display: none; }
+  .result.show { display: block; }
+
+  .result-greeting {
+    font-family: var(--serif);
+    font-size: 28px;
+    line-height: 1.15;
+    margin: 0 0 6px;
+    letter-spacing: -0.005em;
+  }
+  .result-greeting em { color: var(--accent); font-style: italic; }
+  .result-sub {
+    color: var(--ink-muted);
+    font-size: 14px;
+    margin: 0 0 22px;
+  }
+
+  .meet-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 14px;
+    position: relative;
+    overflow: hidden;
+  }
+  .meet-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(247,208,70,0.04), transparent 40%);
+    pointer-events: none;
+  }
+  .meet-rank {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  .meet-name {
+    font-family: var(--serif);
+    font-size: 26px;
+    line-height: 1.1;
+    margin: 0 0 4px;
+    letter-spacing: -0.005em;
+    position: relative;
+  }
+  .meet-headline {
+    color: var(--ink-muted);
+    font-size: 13px;
+    line-height: 1.45;
+    margin-bottom: 14px;
+    position: relative;
+  }
+  .meet-why {
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.55;
+    position: relative;
+    border-top: 1px dashed var(--line);
+    padding-top: 14px;
+  }
+  .meet-why-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    color: var(--ink-dim);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .meet-actions {
+    margin-top: 16px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    background: rgba(255,255,255,0.05);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+  .btn:hover { background: rgba(255,255,255,0.09); border-color: rgba(247,208,70,0.4); }
+  .btn svg { width: 12px; height: 12px; }
+
+  .empty-state {
+    margin-top: 40px;
+    text-align: center;
+    color: var(--ink-dim);
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .footer {
+    margin-top: 56px;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--ink-dim);
+    text-transform: uppercase;
+    text-align: center;
+  }
+  .footer span { color: var(--accent); }
+
+  .not-found {
+    margin-top: 32px;
+    padding: 18px;
+    border: 1px dashed var(--line);
+    border-radius: 14px;
+    color: var(--ink-muted);
+    font-size: 14px;
+    line-height: 1.5;
+    display: none;
+  }
+  .not-found.show { display: block; }
+  .not-found b { color: var(--ink); }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">GrowthX · Singapore Meetup</div>
+    <h1>Who should <em>you</em> meet tonight?</h1>
+    <p class="lede">Type your name. We'll tell you the one or two people in this room who matter most for what you're working on right now.</p>
+
+    <div class="search">
+      <label for="q" class="search-label">Your name</label>
+      <input id="q" autocomplete="off" autocapitalize="words" inputmode="text" placeholder="e.g. Saloni" />
+      <div id="suggestions" class="suggestions" role="listbox"></div>
+    </div>
+
+    <div id="result" class="result"></div>
+    <div id="notfound" class="not-found">
+      Didn't find that name. Try just your first name, or check the spelling. If you registered late, find <b>Udayan</b> — he'll personally introduce you.
+    </div>
+
+    <div class="footer">17 May 2026 · <span>24 in the room</span> · GrowthX</div>
+  </main>
+
+  <script>
+    (async function () {
+      const res = await fetch("./intros.json", { cache: "no-store" });
+      const payload = await res.json();
+      const attendees = payload.attendees;
+
+      const byName = new Map();
+      attendees.forEach((a) => byName.set(a.name.toLowerCase(), a));
+
+      const input = document.getElementById("q");
+      const sugg = document.getElementById("suggestions");
+      const result = document.getElementById("result");
+      const notfound = document.getElementById("notfound");
+
+      const norm = (s) => (s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9 ]/g, "").trim();
+
+      function matches(query) {
+        const q = norm(query);
+        if (!q) return [];
+        return attendees
+          .map((a) => {
+            const name = norm(a.name);
+            let score = 0;
+            if (name === q) score = 100;
+            else if (name.startsWith(q)) score = 80;
+            else if (name.split(" ").some((p) => p.startsWith(q))) score = 60;
+            else if (name.includes(q)) score = 40;
+            return { a, score };
+          })
+          .filter((x) => x.score > 0)
+          .sort((a, b) => b.score - a.score)
+          .slice(0, 6)
+          .map((x) => x.a);
+      }
+
+      let activeIdx = -1;
+
+      function renderSuggestions(list) {
+        if (!list.length) { sugg.classList.remove("open"); sugg.innerHTML = ""; return; }
+        sugg.innerHTML = list
+          .map(
+            (a, i) =>
+              `<div class="suggest-item${i === activeIdx ? " active" : ""}" data-slug="${a.slug}">
+                 <div class="suggest-name">${escapeHtml(a.name)}</div>
+                 <div class="suggest-headline">${escapeHtml(a.headline)}</div>
+               </div>`
+          )
+          .join("");
+        sugg.classList.add("open");
+        sugg.querySelectorAll(".suggest-item").forEach((el) => {
+          el.addEventListener("mousedown", (e) => {
+            e.preventDefault();
+            const slug = el.getAttribute("data-slug");
+            const a = attendees.find((x) => x.slug === slug);
+            if (a) selectAttendee(a);
+          });
+        });
+      }
+
+      function escapeHtml(s) {
+        return (s || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function liButton(li) {
+        if (!li) return "";
+        return `<a class="btn" target="_blank" rel="noopener" href="${li}">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45Z"/></svg>
+          LinkedIn
+        </a>`;
+      }
+
+      function selectAttendee(a) {
+        input.value = a.name;
+        sugg.classList.remove("open");
+        notfound.classList.remove("show");
+
+        const firstName = a.name.split(" ")[0];
+        const meets = a.meet
+          .map((m, i) => {
+            const target = attendees.find((x) => x.slug === m.slug);
+            const headline = target ? target.headline : "";
+            const li = target ? target.linkedin : "";
+            return `
+              <article class="meet-card">
+                <div class="meet-rank">Must-meet #${i + 1}</div>
+                <h2 class="meet-name">${escapeHtml(m.name)}</h2>
+                ${headline ? `<div class="meet-headline">${escapeHtml(headline)}</div>` : ""}
+                <div class="meet-why">
+                  <div class="meet-why-label">Why</div>
+                  ${escapeHtml(m.why)}
+                </div>
+                <div class="meet-actions">
+                  ${liButton(li)}
+                </div>
+              </article>`;
+          })
+          .join("");
+
+        result.innerHTML = `
+          <h2 class="result-greeting">Hey <em>${escapeHtml(firstName)}</em>, find these two.</h2>
+          <p class="result-sub">Walk up, mention GrowthX, and reference the "why" below. That's the whole intro.</p>
+          ${meets}
+        `;
+        result.classList.add("show");
+        result.scrollIntoView({ behavior: "smooth", block: "start" });
+
+        history.replaceState(null, "", `?n=${encodeURIComponent(a.slug)}`);
+      }
+
+      input.addEventListener("input", () => {
+        const list = matches(input.value);
+        activeIdx = -1;
+        renderSuggestions(list);
+        if (input.value.length > 2 && list.length === 0) {
+          notfound.classList.add("show");
+        } else {
+          notfound.classList.remove("show");
+        }
+      });
+
+      input.addEventListener("keydown", (e) => {
+        const items = sugg.querySelectorAll(".suggest-item");
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          activeIdx = Math.min(items.length - 1, activeIdx + 1);
+          renderSuggestions(matches(input.value));
+        } else if (e.key === "ArrowUp") {
+          e.preventDefault();
+          activeIdx = Math.max(0, activeIdx - 1);
+          renderSuggestions(matches(input.value));
+        } else if (e.key === "Enter") {
+          const list = matches(input.value);
+          if (list.length) selectAttendee(list[Math.max(0, activeIdx)]);
+        } else if (e.key === "Escape") {
+          sugg.classList.remove("open");
+        }
+      });
+
+      input.addEventListener("blur", () => {
+        setTimeout(() => sugg.classList.remove("open"), 120);
+      });
+
+      // Deep-link via ?n=slug
+      const params = new URLSearchParams(location.search);
+      const initial = params.get("n");
+      if (initial) {
+        const a = attendees.find((x) => x.slug === initial);
+        if (a) selectAttendee(a);
+      }
+    })();
+  </script>
+</body>
+</html>
